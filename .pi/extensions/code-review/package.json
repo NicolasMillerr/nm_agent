@@ -1,0 +1,11 @@
+{
+  "name": "code-review",
+  "version": "0.1.0",
+  "description": "Code review extension for pi",
+  "dependencies": {
+    "diff": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/diff": "^5.2.1"
+  }
+}
